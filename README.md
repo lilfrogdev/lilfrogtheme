@@ -1,6 +1,6 @@
 # lilfrogtheme
 
-lilfrogtheme is a light theme for Rex, Neovim, and Pi with a soft green background, deep green text, and chocolate plum accents.
+lilfrogtheme is a light theme for Rex, Neovim, Pi, and Hunk with a soft green background, deep green text, and chocolate plum accents.
 
 ![lilfrogtheme in Rex with a palette, YAML, and demo diagnostics](assets/rex-overview.png)
 
@@ -37,6 +37,16 @@ The Pi theme uses the same palette with green accents, plum headings and tool ti
 Follow the [Pi installation instructions](pi/README.md) to link `pi/lilfrogtheme.json` into `~/.pi/agent/themes/`. Run `/reload`, then choose `lilfrogtheme` under **Theme** in `/settings`.
 
 Pi does not set the global terminal background. Use lilfrogtheme in Rex for matching paper colors. No extra packages or extensions are needed.
+
+## Use in Hunk
+
+The Hunk theme uses the same palette with green additions, red deletion signs, and Neovim-matched syntax colors.
+
+![lilfrogtheme in Hunk with a synthetic TypeScript diff](assets/hunk-diff.png)
+
+This is native Hunk 0.24.1 in Rex with transparency enabled. The TypeScript example is synthetic.
+
+Follow the [Hunk installation and isolated preview instructions](hunk/README.md) to merge or link `hunk/lilfrogtheme.toml` into your Hunk user config. The native named theme is checked with Hunk 0.24.1 and needs no extension.
 
 ## Reproduce the Rex demo
 
