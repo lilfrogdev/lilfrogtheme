@@ -1,6 +1,6 @@
 # lilfrogtheme
 
-lilfrogtheme is a light theme for Rex and Neovim with a soft green background, deep green text, and chocolate plum accents.
+lilfrogtheme is a light theme for Rex, Neovim, and Pi with a soft green background, deep green text, and chocolate plum accents.
 
 ![lilfrogtheme in Rex with a palette, YAML, and demo diagnostics](assets/rex-overview.png)
 
@@ -29,6 +29,14 @@ The Neovim colorscheme uses the exact Rex palette with truecolor syntax and edit
 ![lilfrogtheme in Neovim with a real diff of two in-memory Lua buffers](assets/nvim-diff.png)
 
 Follow the [Neovim preview and local load instructions](nvim/README.md). The preview runs without your live configuration, plugins, or file writes.
+
+## Use in Pi
+
+The Pi theme uses the same palette with green accents, plum headings and tool titles, and Neovim-matched syntax colors.
+
+Follow the [Pi installation instructions](pi/README.md) to link `pi/lilfrogtheme.json` into `~/.pi/agent/themes/`. Run `/reload`, then choose `lilfrogtheme` under **Theme** in `/settings`.
+
+Pi does not set the global terminal background. Use lilfrogtheme in Rex for matching paper colors. No extra packages or extensions are needed.
 
 ## Reproduce the Rex demo
 
