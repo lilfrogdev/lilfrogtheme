@@ -1,6 +1,6 @@
 # lilfrogtheme
 
-lilfrogtheme is a light theme for Rex, Neovim, Pi, and Hunk with a soft green background, deep green text, and chocolate plum accents.
+lilfrogtheme is a light theme for Rex, Neovim, Pi, Hunk, and OpenCode with a soft green background, deep green text, and chocolate plum accents.
 
 ![lilfrogtheme in Rex with a palette, YAML, and demo diagnostics](assets/rex-overview.png)
 
@@ -47,6 +47,16 @@ The Hunk theme uses the same palette with green additions, red deletion signs, a
 This is native Hunk 0.24.1 in Rex with transparency enabled. The TypeScript example is synthetic.
 
 Follow the [Hunk installation and isolated preview instructions](hunk/README.md) to merge or link `hunk/lilfrogtheme.toml` into your Hunk user config. The native named theme is checked with Hunk 0.24.1 and needs no extension.
+
+## Use in OpenCode
+
+The OpenCode theme uses the same palette with green accents, ink-on-green selection, plum headings, and Neovim-matched syntax colors.
+
+![lilfrogtheme selected in the native OpenCode theme picker](assets/opencode-theme.png)
+
+This cropped native OpenCode 2.3.0 preview shows theme selection and focused-row colors. It does not demonstrate syntax or diff rendering.
+
+Follow the [OpenCode installation and isolated preview instructions](opencode/README.md) to link `opencode/lilfrogtheme.json` and select it with `theme.name` in your existing OpenCode `cli.json`. The instructions honor `XDG_CONFIG_HOME`. The self-contained theme provides light mode only and needs no extension.
 
 ## Reproduce the Rex demo
 
