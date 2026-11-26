@@ -60,7 +60,7 @@ Follow the [OpenCode installation and isolated preview instructions](opencode/RE
 
 ## Use in Orca
 
-![Lil Frog in Orca with a TypeScript editor and the terminal ANSI palette side by side](assets/orca-workspace.png)
+![lilfrogtheme in Orca with a TypeScript editor and the terminal ANSI palette side by side](assets/orca-workspace.png)
 
 Install the plugin from a local checkout with Orca 1.4.246 or later. Run this command from the repository root:
 
@@ -68,9 +68,9 @@ Install the plugin from a local checkout with Orca 1.4.246 or later. Run this co
 orca plugin install .
 ```
 
-In **Settings → Appearance**, choose **Light** mode and set the interface's **Light theme** to **Lil Frog**. Leave **Light editor theme** set to **Same as app theme** for matching syntax colors.
+In **Settings → Appearance**, choose **Light** mode and set the interface's **Light theme** to **lilfrogtheme**. Leave **Light editor theme** set to **Same as app theme** for matching syntax colors.
 
-Under **Terminal themes**, select **Light**, turn off **Match dark mode**, and set **Light theme** to **Lil Frog**.
+Under **Terminal themes**, select **Light**, turn off **Match dark mode**, and set **Light theme** to **lilfrogtheme**.
 
 [See the Appearance settings](assets/orca-appearance.png). The screenshots show Orca 1.4.277 with synthetic workspace content. The plugin has no executable code or permissions and leaves dark mode unchanged.
 

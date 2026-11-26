@@ -1,7 +1,7 @@
 {
   "manifestVersion": 2,
   "id": "lilfrogtheme",
-  "name": "Lil Frog",
+  "name": "lilfrogtheme",
   "version": "0.1.0",
   "execution": "data",
   "description": "A soft green light theme with plum accents and matching editor and terminal colors.",
@@ -13,14 +13,14 @@
     "themes": [
       {
         "id": "lilfrogtheme",
-        "title": "Lil Frog",
+        "title": "lilfrogtheme",
         "path": "orca/app.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "lilfrogtheme",
-        "title": "Lil Frog",
+        "title": "lilfrogtheme",
         "path": "orca/terminal.json"
       }
     ]
