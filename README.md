@@ -1,6 +1,6 @@
 # lilfrogtheme
 
-lilfrogtheme is a light theme for Rex, Neovim, Pi, Hunk, and OpenCode with a soft green background, deep green text, and chocolate plum accents.
+lilfrogtheme is a light theme for Rex, Neovim, Pi, Hunk, OpenCode, and Orca with a soft green background, deep green text, and chocolate plum accents.
 
 ![lilfrogtheme in Rex with a palette, YAML, and demo diagnostics](assets/rex-overview.png)
 
@@ -57,6 +57,22 @@ The OpenCode theme uses the same palette with green accents, ink-on-green select
 This cropped native OpenCode 2.3.0 preview shows theme selection and focused-row colors. It does not demonstrate syntax or diff rendering.
 
 Follow the [OpenCode installation and isolated preview instructions](opencode/README.md) to link `opencode/lilfrogtheme.json` and select it with `theme.name` in your existing OpenCode `cli.json`. The instructions honor `XDG_CONFIG_HOME`. The self-contained theme provides light mode only and needs no extension.
+
+## Use in Orca
+
+![lilfrogtheme in Orca with a TypeScript editor and the terminal ANSI palette side by side](assets/orca-workspace.png)
+
+Install the plugin from a local checkout with Orca 1.4.246 or later. Run this command from the repository root:
+
+```sh
+orca plugin install .
+```
+
+In **Settings → Appearance**, choose **Light** mode and set the interface's **Light theme** to **lilfrogtheme**. Leave **Light editor theme** set to **Same as app theme** for matching syntax colors.
+
+Under **Terminal themes**, select **Light**, turn off **Match dark mode**, and set **Light theme** to **lilfrogtheme**.
+
+[See the Appearance settings](assets/orca-appearance.png). The screenshots show Orca 1.4.277 with synthetic workspace content. The plugin has no executable code or permissions and leaves dark mode unchanged.
 
 ## Reproduce the Rex demo
 

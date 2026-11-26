@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "lilfrogtheme",
+  "name": "lilfrogtheme",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "A soft green light theme with plum accents and matching editor and terminal colors.",
+  "repository": "https://github.com/lilfrogdev/lilfrogtheme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "lilfrogtheme",
+        "title": "lilfrogtheme",
+        "path": "orca/app.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "lilfrogtheme",
+        "title": "lilfrogtheme",
+        "path": "orca/terminal.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
