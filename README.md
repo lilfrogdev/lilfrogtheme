@@ -1,6 +1,6 @@
 # lilfrogtheme
 
-lilfrogtheme is a light theme for Rex, Neovim, Pi, Hunk, OpenCode, and Orca with a soft green background, deep green text, and chocolate plum accents.
+lilfrogtheme is a light theme for Rex, Neovim, Pi, Hunk, OpenCode, Orca, and T3 Code with a soft green background, deep green text, and chocolate plum accents.
 
 ![lilfrogtheme in Rex with a palette, YAML, and demo diagnostics](assets/rex-overview.png)
 
@@ -73,6 +73,20 @@ In **Settings → Appearance**, choose **Light** mode and set the interface's **
 Under **Terminal themes**, select **Light**, turn off **Match dark mode**, and set **Light theme** to **lilfrogtheme**.
 
 [See the Appearance settings](assets/orca-appearance.png). The screenshots show Orca 1.4.277 with synthetic workspace content. The plugin has no executable code or permissions and leaves dark mode unchanged.
+
+## Use in T3 Code
+
+![lilfrogtheme in T3 Code with the workspace, integrated terminal, and TypeScript diff](assets/t3code-workspace.png)
+
+Publish and apply the theme from the repository root with the T3 Code CLI:
+
+```sh
+t3 theme set ./t3code/lilfrogtheme.json
+```
+
+This installs [lilfrogtheme.json](t3code/lilfrogtheme.json) as `lilfrogtheme` in your T3 Code themes directory and switches the local desktop and web app to it. In **Settings → Appearance**, confirm **Light** mode and **lilfrogtheme** are selected.
+
+[See the Appearance settings](assets/t3code-appearance.png) and [T3 Code installation and palette notes](t3code/README.md). The screenshots show T3 Code Nightly (`0.1.14-nightly.20261202.5597`) with synthetic workspace content. The theme provides light mode only and leaves dark mode unchanged.
 
 ## Reproduce the Rex demo
 
